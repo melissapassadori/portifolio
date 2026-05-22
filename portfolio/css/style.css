@@ -1,0 +1,357 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.cabecalho{
+    background-color: #dbeafe;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo h2{
+    color: #2563eb;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.links li a{
+    text-decoration: none;
+    color: black;
+}
+
+.btnContato{
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 120px;
+    height: 35px;
+}
+
+.banner{
+    display: flex;
+    padding: 80px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #eff6ff;
+    text-align: center;
+    gap: 20px;
+}
+
+.tituloBanner{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.subTituloBanner{
+    font-weight: normal;
+    font-family: "Dubai Light";
+    font-size: 20px;
+}
+
+.btnBanner{
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 200px;
+    height: 35px;
+}
+
+.imgBanner img{
+    width: 550px;
+    border-radius: 20px;
+}
+
+.sobre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 80px;
+}
+
+.fotoSobre img{
+    width: 500px;
+    border-radius: 20px;
+}
+
+.textoSobre{
+    font-size: 20px;
+}
+
+.fotoSobre img{
+    width: 300px;
+    border-radius: 20px;
+}
+
+.textoSobre h2{
+    color: #2563eb;
+}
+
+.habilidades{
+    background-color: #dbeafe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.habilidades h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.listaHabilidades{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.habilidade{
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 2px 3px 5px #cecece;
+}
+
+.cursos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.cursos h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.listaCursos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.curso{
+    width: 250px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px #cecece;
+}
+
+.experiencia{
+    background-color: #eff6ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.experiencia h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.experienciaBox{
+    width: 500px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 2px 3px 5px #cecece;
+}
+
+.formacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.formacao h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.conteudoFormacao{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.formacaoBox{
+    width: 250px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px #cecece;
+}
+
+.projetos{
+    background-color: #dbeafe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.projetos h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.galeriaProjetos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.projeto{
+    width: 300px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px #cecece;
+    text-align: center;
+}
+
+.projeto img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.projeto a{
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.contato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.contato h2{
+    color: #2563eb;
+    font-size: 40px;
+}
+
+.fundoContato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.formularioContato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.formularioContato input,
+.formularioContato textarea{
+    width: 300px;
+    height: 40px;
+    border-radius: 15px;
+    border-color: #cecece;
+    box-shadow: 2px 3px 2px #cecece;
+    margin-bottom: 20px;
+}
+
+.formularioContato textarea{
+    height: 100px;
+}
+
+.formularioContato button{
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 200px;
+    height: 35px;
+}
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #eff6ff;
+    padding: 30px;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    list-style: none;
+    background-color: #ffffff;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+nav ul li:hover .submenu{
+    display: block;
+}
+
+.submenu li{
+    margin: 10px;
+}
+
+.submenu li a:hover{
+    background-color: #2563eb;
+    color: #fafafa;
+    border-radius: 5px;
+}
+
+@media(max-width:768px){
+
+    .cabecalho,
+    .menu,
+    .sobre,
+    .listaHabilidades,
+    .listaCursos,
+    .conteudoFormacao,
+    .galeriaProjetos{
+        flex-direction: column;
+    }
+
+    .fotoSobre,
+    .textoSobre{
+        width: 100%;
+    }
+
+    .experienciaBox{
+        width: 300px;
+    }
+
+}
